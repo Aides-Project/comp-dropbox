@@ -3,6 +3,7 @@
   "component.description": "浏览 Dropbox 私人文件夹，查看历史版本并保存经过核验的副本。",
   "skill.organize.name": "保存 Dropbox 副本",
   "connector.dropbox.name": "Dropbox",
+  "connector.dropbox.resourceHint": "在 Dropbox 文件夹列表中选择并确认授权空间内的一个私人顶层文件夹。Aides 自动记录账户、命名空间和文件夹的组合 ID（dbid:…/1234/id:…），无需手填。",
   "view.files.name": "Dropbox 文件",
   "view.transfer.name": "文件传输",
   "widget.recent.name": "最近更改",
