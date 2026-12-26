@@ -88,7 +88,7 @@ test('Both pages filter and page the actionable list instead of a detached resul
 })
 
 test('Localize every service status, file type and origin without changing its wire value',()=>{
-  const keys=new Set(['ui.status.pending','ui.status.unknown'])
+  const keys=new Set(['ui.status.pending','ui.status.unknown','ui.downloadable.true','ui.downloadable.false'])
   for(const {output} of connector.operations){
     for(const fields of [output.properties,output.properties.items?.items.properties]){
       for(const field of ['status','type','kind']){

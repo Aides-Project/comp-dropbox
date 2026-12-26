@@ -79,5 +79,7 @@
   "edit.replacing": "Replace an existing file…",
   "edit.replaceid": "Current file ID",
   "edit.replaceversion": "Current file version",
-  "replace.help": "To replace a file, select the same-name destination on this page first. Check the local file, then confirm the displayed ID and version before approving replacement. A newer remote revision stops the upload."
+  "replace.help": "To replace a file, select the same-name destination on this page first. Check the local file, then confirm the displayed ID and version before approving replacement. A newer remote revision stops the upload.",
+  "ui.downloadable.true": "Available to download",
+  "ui.downloadable.false": "Preview and download unavailable"
 }

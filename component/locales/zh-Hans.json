@@ -79,5 +79,7 @@
   "edit.replacing": "替换已有文件…",
   "edit.replaceid": "当前文件 ID",
   "edit.replaceversion": "当前文件版本",
-  "replace.help": "若要替换，请先在当前页选择同名目标，再读取主机文件，核对显示的 ID 与版本后批准替换。若远端版本变化，上传会停止。"
+  "replace.help": "若要替换，请先在当前页选择同名目标，再读取主机文件，核对显示的 ID 与版本后批准替换。若远端版本变化，上传会停止。",
+  "ui.downloadable.true": "可下载",
+  "ui.downloadable.false": "不可预览或下载"
 }
