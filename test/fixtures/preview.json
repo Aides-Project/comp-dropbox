@@ -1,0 +1,89 @@
+{
+  "browse": {
+    "resource": "dbid:alpha/123/id:root",
+    "source": "Dropbox",
+    "status": "ok",
+    "asOf": "2026-12-20T00:00:00Z",
+    "folder": "id:projects",
+    "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "items": [
+      {
+        "id": "id:doc",
+        "title": "Brief.docx",
+        "detail": "rev 123456789a · 80 B",
+        "type": "file",
+        "size": 80,
+        "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "modified": "2026-12-20T00:00:00Z",
+        "path": "id:projects/id:doc",
+        "downloadable": true
+      },
+      {
+        "id": "id:second",
+        "title": "会议 Notes",
+        "detail": "",
+        "type": "folder",
+        "size": 0,
+        "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "modified": "",
+        "path": "id:projects/id:second",
+        "downloadable": false
+      }
+    ],
+    "summary": [
+      {
+        "resource": "dbid:alpha/123/id:root",
+        "source": "Dropbox",
+        "status": "ok",
+        "asOf": "2026-12-20T00:00:00Z",
+        "folder": "id:projects",
+        "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    ]
+  },
+  "list": {
+    "items": [
+      {
+        "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "name": "Brief.docx",
+        "size": 85,
+        "kind": "external",
+        "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      }
+    ],
+    "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "offset": 0,
+    "more": false
+  },
+  "recent": {
+    "resource": "dbid:alpha/123/id:root",
+    "source": "Dropbox",
+    "status": "ok",
+    "asOf": "2026-12-20T00:00:00Z",
+    "folder": "",
+    "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "items": [
+      {
+        "id": "id:doc",
+        "title": "Brief.docx",
+        "detail": "rev 123456789a · 80 B",
+        "type": "file",
+        "size": 80,
+        "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "modified": "2026-12-20T00:00:00Z",
+        "path": "id:doc",
+        "downloadable": true
+      }
+    ],
+    "summary": [
+      {
+        "resource": "dbid:alpha/123/id:root",
+        "source": "Dropbox",
+        "status": "ok",
+        "asOf": "2026-12-20T00:00:00Z",
+        "folder": "",
+        "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    ]
+  }
+}
