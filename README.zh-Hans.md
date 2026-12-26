@@ -4,7 +4,7 @@
 
 ## 概览 {#overview}
 
-浏览一个 Dropbox 私人文件夹，核对历史版本并保存经过验证的文件副本。此独立组件是本地候选版，公开登录与分发仍待注册批准和实测。
+浏览一个 Dropbox 私人文件夹，核对历史版本并保存经过验证的文件副本。公开登录仍待注册批准和实测，分发需另行审核。
 
 ## 功能 {#features}
 
@@ -40,7 +40,7 @@
 
 ## 开发 {#development}
 
-使用 Node.js 24.12 或更高版本以及[固定工具版本](https://github.com/Aides-Project/components/tree/fb38dca1f923a86fb6eb452a2a873de701b58a26)。将 AIDES_COMPONENT_CLI 指向该检出的 cli/index.mts 绝对路径。宿主变更应搭配本轮受审工具，在隔离调试工作区测试。
+使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。按[英文开发步骤](README.md#development)运行检查，使用隔离的调试工作区测试宿主变更。
 
 ~~~sh
 node "$AIDES_COMPONENT_CLI" inspect
@@ -48,6 +48,7 @@ node "$AIDES_COMPONENT_CLI" validate
 node "$AIDES_COMPONENT_CLI" locales
 node "$AIDES_COMPONENT_CLI" test component test/fixtures/contracts.json
 node --test test/*.test.mjs
+node "$AIDES_COMPONENT_CLI" publication check
 node "$AIDES_COMPONENT_CLI" publication check --version 1.0.0
 node "$AIDES_COMPONENT_CLI" package
 node "$AIDES_COMPONENT_CLI" verify dist/*.zip dist/*.sha256
