@@ -4,7 +4,7 @@
 
 ## Overview
 
-Browse one private Dropbox folder, inspect revisions and save a verified copy of a file. This independent Aides component is a local candidate. Public sign-in and distribution remain unavailable pending approved registration and testing.
+Browse one private Dropbox folder, inspect revisions and save a verified copy of a file. Public sign-in remains unavailable pending approved registration and testing. Distribution requires separate review.
 
 ## Features
 
@@ -40,7 +40,7 @@ Keep the folder small. Each listing scans up to ten provider pages or 1,000 entr
 
 ## Development
 
-Use Node.js 24.12 or later with the [pinned tools](https://github.com/Aides-Project/components/tree/fb38dca1f923a86fb6eb452a2a873de701b58a26). Set AIDES_COMPONENT_CLI to the absolute path of cli/index.mts. Test host changes in an isolated debug workspace using the matching reviewed ecosystem tools.
+Use Node.js 24.12 or later. Set AIDES_COMPONENT_CLI to the absolute path of cli/index.mts in the [pinned tools checkout](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020). Use the CLI and SDK from that same revision. Test host changes in an isolated debug workspace.
 
 ~~~sh
 node "$AIDES_COMPONENT_CLI" inspect
@@ -48,6 +48,7 @@ node "$AIDES_COMPONENT_CLI" validate
 node "$AIDES_COMPONENT_CLI" locales
 node "$AIDES_COMPONENT_CLI" test component test/fixtures/contracts.json
 node --test test/*.test.mjs
+node "$AIDES_COMPONENT_CLI" publication check
 node "$AIDES_COMPONENT_CLI" publication check --version 1.0.0
 node "$AIDES_COMPONENT_CLI" package
 node "$AIDES_COMPONENT_CLI" verify dist/*.zip dist/*.sha256
