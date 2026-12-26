@@ -38,5 +38,33 @@
         "Save a report to Dropbox"
       ]
     }
+  ],
+  "views": [
+    {
+      "id": "files",
+      "name": "Dropbox files",
+      "entry": "views/files.json",
+      "requires": [
+        "connector:dropbox"
+      ]
+    },
+    {
+      "id": "transfer",
+      "name": "Transfers",
+      "entry": "views/transfer.json",
+      "requires": [
+        "connector:dropbox"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "recent",
+      "name": "Recent changes",
+      "entry": "widgets/recent.json",
+      "requires": [
+        "connector:dropbox"
+      ]
+    }
   ]
 }
