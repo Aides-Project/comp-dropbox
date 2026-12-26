@@ -3,6 +3,7 @@
   "component.description": "Browse a private Dropbox folder, check revisions and save verified copies.",
   "skill.organize.name": "Save a Dropbox copy",
   "connector.dropbox.name": "Dropbox",
+  "connector.dropbox.resourceHint": "List Dropbox folders and confirm one private top-level folder in the authorized space. Aides records the account, namespace and folder IDs together (dbid:…/1234/id:…). No typing is needed.",
   "view.files.name": "Dropbox files",
   "view.transfer.name": "Transfers",
   "widget.recent.name": "Recent changes",

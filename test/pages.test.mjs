@@ -12,6 +12,13 @@ import recent from '../component/widgets/recent.json' with {type:'json'}
 function inputs(page,id){return page.actions.find(a=>a.id===id).input}
 function controls(nodes){return nodes.flatMap(n=>[n,...controls(n.children??[])])}
 
+test('Folder setup explains the private Dropbox selection and automatic ID in both languages',()=>{
+  const key='connector.'+manifest.connectors[0].id+'.resourceHint'
+  assert.match(en[key],/private top-level folder/)
+  assert.match(zh[key],/私人顶层文件夹/)
+  for(const locale of [en,zh]) assert.match(locale[key],/dbid:…\/\d+\/id:…/)
+})
+
 test('Native pages, both dictionaries and read-only automatic sources',()=>{
   assert.deepEqual(Object.keys(en).sort(),Object.keys(zh).sort())
   for(const entry of [...manifest.views,...manifest.widgets]){
