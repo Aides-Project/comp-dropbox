@@ -79,5 +79,5 @@
   "edit.replacing": "Replace an existing file…",
   "edit.replaceid": "Current file ID",
   "edit.replaceversion": "Current file version",
-  "replace.help": "Only to replace a same-name file, enter its ID and Version from this listing before checking the local file. A newer revision stops the upload. For another copy, choose a different name or folder."
+  "replace.help": "To replace a file, select the same-name destination on this page first. Check the local file, then confirm the displayed ID and version before approving replacement. A newer remote revision stops the upload."
 }

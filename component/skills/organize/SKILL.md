@@ -22,7 +22,10 @@ name on a local duplicate or a new subfolder. In Transfers, check the approved
 host file, byte count and SHA-256, compare the displayed destination and select
 Upload a new copy. For a copy from another approved location, open Files and
 review the one-shot copy. Explicit revision replacement is a separate decision.
-Do not offer it for a request to keep the old file.
+Do not offer it for a request to keep the old file. Only on a separate request
+to replace a revision, select the matching same-name destination on this page
+first. Check the local file, then confirm the displayed ID and version before
+approving the replacement in Transfers.
 
 On denial or revocation, stop. On a conflict, keep the draft and reload the
 current version before obtaining fresh approval. For a disconnection or an
@@ -35,3 +38,6 @@ list cannot establish that a name is unused. A stale widget cannot verify a writ
 或选择新目录。在“文件传输”核对主机文件、大小、摘要和目标，选“上传新副本”，
 不能选“替换指定版本”。跨位置复制请从“文件”发起。未经批准或回执不明确时
 立即停止，在原生页面核对结果，不能自动重试。不要让用户把文档或凭据贴到聊天。
+
+如用户另行明确要求替换，请先在当前页选择同名目标，再读取主机文件，核对显示的
+ID 与版本后批准替换。
