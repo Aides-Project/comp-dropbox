@@ -69,6 +69,14 @@ test('Reviewed local file and selected output are never free text or Chat action
   assert.equal(files.chat,undefined)
 })
 
+test('Transfer help distinguishes inline preview from persistent copies in both languages',()=>{
+  assert.ok(controls(transfer.layout).some(n=>n.text==='@l10n:save.help'))
+  assert.match(en['save.help'],/Preview.*display.*download.*storage.*output folder/)
+  assert.match(zh['save.help'],/预览.*展示.*下载.*存储.*输出目录/)
+  assert.equal(inputs(transfer,'preview').directory,undefined)
+  assert.equal(inputs(transfer,'download').directory,'$data.list.directory')
+})
+
 test('Both pages filter and page the actionable list instead of a detached result',()=>{
   for(const page of [files,transfer]){
     const browse=page.dataSources.find(source=>source.operation==='browse')

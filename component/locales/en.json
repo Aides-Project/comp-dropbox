@@ -54,7 +54,7 @@
   "edit.newname": "New name",
   "edit.destination": "Destination folder ID chain · blank for selected folder",
   "send.help": "Select a host file, check its name, size and digest, then approve a new copy up to 32 MiB. Use Files for one-shot copies up to 192 KiB between approved locations.",
-  "save.help": "Preview and download require download access. To save a copy, select a host output folder. Check the receipt and SHA-256.",
+  "save.help": "Preview needs content read access and display permission. To download, also allow storage and select a host output folder. Check the receipt and SHA-256.",
   "edit.page": "PDF page · use 1 for other files",
   "recent.help": "Latest files in the selected folder. Unavailable results with a timestamp may show an older approved snapshot. Check access in Accounts.",
   "edit.advanced": "Folder options and version",
