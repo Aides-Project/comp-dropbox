@@ -1,3 +1,13 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
+
+### Added
+
+- Browse a selected private folder, search names and review file revisions in English and Simplified Chinese.
+- Preview files, save verified copies, create folders and review moves or renames. Replacing an observed revision requires a separate approval.
+- Add a recent files widget and optional incremental metadata refresh.
+
+### Security
+
+- Require a reviewed Dropbox connection. Keep file access in the native interface and restrict background work to separately approved metadata refresh.
