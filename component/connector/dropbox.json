@@ -1444,7 +1444,7 @@
       "aliases": [
         "下载新副本"
       ],
-      "description": "Save the exact file version in the selected output folder. Never overwrite.",
+      "description": "With display and storage permission, save the selected version to the approved output folder. Never overwrite.",
       "input": {
         "type": "object",
         "properties": {

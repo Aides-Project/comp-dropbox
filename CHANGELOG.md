@@ -11,3 +11,4 @@
 ### Security
 
 - Require a reviewed Dropbox connection. Keep file access in the native interface and restrict background work to separately approved metadata refresh.
+- Require display and storage permission to save a Dropbox copy. Inline preview needs only display permission alongside content read access.

@@ -34,6 +34,7 @@ Keep the folder small. Each listing scans up to ten provider pages or 1,000 entr
 ## Permissions
 
 - Account verification and directory metadata need **account_info.read** and **files.metadata.read**. Preview and download add **files.content.read**. Folder creation, rename and move add **files.content.write**. Upload and replacement require both content permissions for verification. No deletion or sharing tools are included.
+- Inline preview requires display permission. Downloading a copy or copying from Dropbox in Files also requires explicit storage permission for the selected folder. Approve the destination separately. If storage is denied, preview remains available with content read access and display permission.
 - Confirm each transfer and destination. A local save is separate from a Dropbox upload. Metadata sync is optional and needs explicit display, storage and automation grants. It maintains a private cursor and selected-folder metadata. Model processing, search indexing, vector storage and automatic writes are disabled.
 - On restricted access, stop and check the account, Area and organization. Respect the displayed delay on rate limits. To disconnect, disable refresh, remove the Area binding and revoke access in Accounts and in Dropbox connected apps. Remove the component separately. User files and independent copies remain. Review grants after reconnecting or upgrading. The initial version requires no data migration.
 
