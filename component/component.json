@@ -1,16 +1,42 @@
 {
   "schemaVersion": 1,
   "id": "dropbox",
-  "name": "dropbox",
+  "name": "Dropbox",
   "version": "1.0.0",
-  "minAidesVersion": "0.5.0",
-  "description": "Browse Dropbox files, compare versions and review sharing options.",
+  "minAidesVersion": "0.8.3",
+  "description": "Browse a private Dropbox folder, check revisions and save verified copies.",
   "license": "MIT",
+  "keywords": [
+    "Dropbox",
+    "file transfer",
+    "revision history",
+    "云盘",
+    "网盘",
+    "文件夹",
+    "版本历史",
+    "报告副本"
+  ],
+  "connectors": [
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "entry": "connector/dropbox.json"
+    }
+  ],
   "skills": [
     {
-      "id": "example",
-      "name": "Edit prose",
-      "entry": "skills/example/SKILL.md"
+      "id": "organize",
+      "name": "Save a Dropbox copy",
+      "entry": "skills/organize/SKILL.md",
+      "requires": [
+        "connector:dropbox"
+      ],
+      "aliases": [
+        "保留旧版",
+        "保存 Dropbox 副本",
+        "把本周报告保存到项目文件夹",
+        "Save a report to Dropbox"
+      ]
     }
   ]
 }

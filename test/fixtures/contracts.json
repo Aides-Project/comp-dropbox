@@ -1,0 +1,4363 @@
+[
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "query": "Review"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "url": "https://example.invalid"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "accessToken": "fake"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": ""
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "name": "a"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": ""
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "overwrite": true
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "drive": "D2"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ],
+      "downloadUrl": "redacted"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "automation",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {},
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "agent",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "script",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "automation",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "widget",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "agent",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "script",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "automation",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "widget",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "script",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "automation",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "widget",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "script",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "automation",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "widget",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "script",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "automation",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "widget",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "transfer": true
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "path",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "overwrite": true
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "path",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "uploadUrl": "redacted"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "raw": "inline"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 0
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "unknown",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "content": "raw"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "partial",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "restricted",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "rateLimited",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [],
+      "retryAfter": 60
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "unavailable",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "agent",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "view",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "widget",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "script",
+    "input": {},
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "folder": "other"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "cursor": "redacted"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "accept"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "agent",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "browse",
+    "caller": "view",
+    "input": {
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "details",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "versions",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "ok",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "1.0",
+          "detail": "2026-12-20T00:00:00Z · 80 B",
+          "type": "version",
+          "size": 80,
+          "version": "1.0",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "mkdir",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "name": "Drafts",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Drafts",
+          "detail": "Draft",
+          "type": "folder",
+          "size": 0,
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "rename",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "name": "Brief.docx",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "id:projects",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:projects/id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "move",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "id:projects",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "old": "Review.docx",
+      "destination": "",
+      "destinationVersion": "root",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "folder": "",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Review.docx",
+          "detail": "Draft",
+          "type": "file",
+          "size": 80,
+          "version": "v2",
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1,
+      "auth": "foreign"
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1,
+      "headers": "foreign"
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1,
+      "cursor": "foreign"
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1,
+      "url": "foreign"
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1,
+      "bytes": "foreign"
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "preview",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "page": 1,
+      "overwrite": "foreign"
+    },
+    "output": {
+      "name": "page.pdf",
+      "kind": "staged",
+      "mediaType": "application/pdf",
+      "size": 512,
+      "preview": {}
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "auth": "foreign"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "headers": "foreign"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "cursor": "foreign"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "url": "foreign"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "bytes": "foreign"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "download",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "name": "Brief.docx",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "receipt": "receipt",
+      "items": [
+        {
+          "index": 0,
+          "name": "Brief.docx",
+          "status": "ok",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "agent",
+    "input": {},
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {
+      "auth": "foreign"
+    },
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {
+      "headers": "foreign"
+    },
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {
+      "cursor": "foreign"
+    },
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {
+      "url": "foreign"
+    },
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {
+      "bytes": "foreign"
+    },
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "list",
+    "caller": "view",
+    "input": {
+      "overwrite": "foreign"
+    },
+    "output": {
+      "items": [
+        {
+          "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "Brief.docx",
+          "size": 85,
+          "kind": "external",
+          "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        }
+      ],
+      "directory": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "offset": 0,
+      "more": false
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "agent",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "auth": "foreign"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "headers": "foreign"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "cursor": "foreign"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "url": "foreign"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "bytes": "foreign"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "read",
+    "caller": "view",
+    "input": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "size": 85,
+      "kind": "external",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "upload",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "agent",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "recent",
+    "caller": "widget",
+    "input": {
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "agent",
+    "input": {},
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "refresh",
+    "caller": "automation",
+    "input": {
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "empty",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "items": []
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "agent",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "auth": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "headers": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "cursor": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  },
+  {
+    "connector": "dropbox",
+    "operation": "replace",
+    "caller": "view",
+    "input": {
+      "resource": "dbid:alpha/123/id:root",
+      "folderVersion": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "handle": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "Brief.docx",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "id": "id:doc",
+      "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "overwrite": "foreign"
+    },
+    "output": {
+      "resource": "dbid:alpha/123/id:root",
+      "folder": "",
+      "source": "Dropbox",
+      "status": "verified",
+      "asOf": "2026-12-20T00:00:00Z",
+      "version": "parent2",
+      "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "summary": [
+        {
+          "resource": "dbid:alpha/123/id:root",
+          "folder": "",
+          "source": "Dropbox",
+          "status": "verified",
+          "asOf": "2026-12-20T00:00:00Z",
+          "version": "parent2",
+          "digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "items": [
+        {
+          "id": "id:doc",
+          "title": "Brief.docx",
+          "detail": "Draft",
+          "type": "file",
+          "version": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size": 85,
+          "modified": "2026-12-20T00:00:00Z",
+          "path": "id:doc"
+        }
+      ]
+    },
+    "expect": "deny"
+  }
+]
