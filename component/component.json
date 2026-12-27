@@ -3,7 +3,7 @@
   "id": "dropbox",
   "name": "Dropbox",
   "version": "1.0.0",
-  "minAidesVersion": "0.8.3",
+  "minAidesVersion": "0.8.6",
   "description": "Browse a private Dropbox folder, check revisions and save verified copies.",
   "license": "MIT",
   "keywords": [
@@ -20,7 +20,7 @@
     {
       "id": "dropbox",
       "name": "Dropbox",
-      "entry": "connector/dropbox.json"
+      "entry": "connectors/dropbox.json"
     }
   ],
   "skills": [

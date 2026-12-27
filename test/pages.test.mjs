@@ -2,7 +2,7 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import manifest from '../component/component.json' with {type:'json'}
-import connector from '../component/connector/dropbox.json' with {type:'json'}
+import connector from '../component/connectors/dropbox.json' with {type:'json'}
 import en from '../component/locales/en.json' with {type:'json'}
 import zh from '../component/locales/zh-Hans.json' with {type:'json'}
 import files from '../component/views/files.json' with {type:'json'}

@@ -2,12 +2,12 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import manifest from '../component/component.json' with {type:'json'}
-import connector from '../component/connector/dropbox.json' with {type:'json'}
+import connector from '../component/connectors/dropbox.json' with {type:'json'}
 import cases from './fixtures/contracts.json' with {type:'json'}
 
 test('Only one connected origin, a private directory and audited display or sync callers',()=>{
   assert.equal(manifest.id,'dropbox')
-  assert.equal(manifest.minAidesVersion,'0.8.3')
+  assert.equal(manifest.minAidesVersion,'0.8.6')
   assert.deepEqual(connector.connections,[{id:'dropbox',origin:'https://api.dropboxapi.com'}])
   assert.deepEqual(connector.resources,[{id:'folder',type:'directory'}])
   const actions={browse:'read',details:'read',versions:'read',recent:'read',refresh:'refresh',

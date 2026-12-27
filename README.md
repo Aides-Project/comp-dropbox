@@ -27,7 +27,7 @@ For an explicit revision replacement, enable **Replace an existing file**, choos
 
 ## Requirements
 
-Use Aides 0.8.3 or later with ecosystem services v2, host v1 service, file and sync support, a reviewed signed Dropbox public client, an eligible account and network access. This package contains no credentials. The client uses authorization code with PKCE. Organization policies, plan limits and network costs may apply. No separate component fee is charged.
+Use Aides 0.8.6 or later with ecosystem services v2, host v1 service, file and sync support, a reviewed signed Dropbox public client, an eligible account and network access. This package contains no credentials. The client uses authorization code with PKCE. Organization policies, plan limits and network costs may apply. No separate component fee is charged.
 
 Keep the folder small. Each listing scans up to ten provider pages or 1,000 entries and shows at most 100 per page. Search filters only that scan. History checks up to 100 revisions of the same file ID and path. Shared or mounted entries, links and out-of-scope revisions may be omitted. Partial results cannot establish that a name is free. Navigation allows five levels under the selected folder. Transfers are limited to 32 MiB, with smaller format-specific preview limits. Files copies between locations are limited to 192 KiB.
 
