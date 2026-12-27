@@ -135,3 +135,27 @@ test('Both views show localized account guidance and forward only the loaded roo
   }
   assert.deepEqual(recent.dataSources.map(source=>[source.operation,source.input]),[['recent',{}]])
 })
+
+test('Recent changes previews localized file metadata in three sizes without changing the live source',()=>{
+  assert.equal(recent.size,'medium')
+  const {version,variants,sample}=recent.widgetPresentation
+  assert.equal(version,1)
+  assert.deepEqual(variants,{small:{maxRows:1},medium:{maxRows:3},large:{maxRows:6}})
+  assert.equal(recent.target,'files')
+  assert.equal(sample.rows.length,4)
+  for(const locale of [en,zh]){
+    const rows=sample.rows.map(row=>Object.fromEntries(Object.entries(row).map(([key,ref])=>{
+      assert.match(ref,/^@l10n:widget\.recent\.sample\./)
+      return [key,locale[ref.slice(6)]]
+    })))
+    assert.equal(new Set(rows.map(row=>row.title)).size,rows.length)
+    for(const {title,value,detail} of rows){
+      assert.match(title,/^[^/]+\.(pdf|png|docx|csv)$/)
+      assert.match(value,/^(?:[01]\d|2[0-3]):[0-5]\d$/)
+      assert.match(detail,/^\d+(?:\.\d+)? [KM]B$/)
+    }
+    assert.deepEqual(rows.map(row=>row.value),rows.map(row=>row.value).sort().reverse())
+  }
+  const {widgetPresentation,...live}=recent
+  assert.doesNotMatch(JSON.stringify(live),/widget\.recent\.sample\./)
+})

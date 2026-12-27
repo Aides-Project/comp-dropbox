@@ -10,7 +10,7 @@ Browse one private Dropbox folder, inspect revisions and save a verified copy of
 
 - **Dropbox files** searches names in the current directory. Open a row for details, revision history or a proposed rename or move. Use Folder options to navigate by a relative folder ID chain. Clear it to return to the selected folder.
 - **Transfers** previews supported files and PDF pages. Download a new local copy, upload a new file, or separately approve replacement of an observed revision. The host checks the file ID, Dropbox revision, bytes and [Dropbox content hash](https://docs.dropboxapi.com/dropbox-api/docs/technical-reference/content-hash). The local digest is ordinary SHA-256.
-- **Recent changes** shows up to ten recently modified files directly inside the selected folder. Check its time and status. If the network is unavailable, a previously permitted snapshot may appear. Open the widget to check Dropbox files. Scheduling a metadata refresh requires separate permission.
+- **Recent changes** lists files in the selected folder, newest first. Small shows up to one file, medium (the default) up to three and large up to six. Edit widgets previews fictional filenames, modification times and sizes offline without reading your Dropbox folder. Check its time and status. If the network is unavailable, a previously permitted snapshot may appear. Open the widget to check Dropbox files. Scheduling a metadata refresh requires separate permission.
 - **Save a Dropbox copy** guides you through the native steps in English or Simplified Chinese. Chat cannot query the folder, receive file data or perform writes.
 
 ## Getting started

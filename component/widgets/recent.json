@@ -155,5 +155,44 @@
       "source": "recent"
     }
   ],
-  "target": "files"
+  "target": "files",
+  "size": "medium",
+  "widgetPresentation": {
+    "version": 1,
+    "variants": {
+      "small": {
+        "maxRows": 1
+      },
+      "medium": {
+        "maxRows": 3
+      },
+      "large": {
+        "maxRows": 6
+      }
+    },
+    "sample": {
+      "rows": [
+        {
+          "title": "@l10n:widget.recent.sample.proof.title",
+          "value": "@l10n:widget.recent.sample.proof.value",
+          "detail": "@l10n:widget.recent.sample.proof.detail"
+        },
+        {
+          "title": "@l10n:widget.recent.sample.cover.title",
+          "value": "@l10n:widget.recent.sample.cover.value",
+          "detail": "@l10n:widget.recent.sample.cover.detail"
+        },
+        {
+          "title": "@l10n:widget.recent.sample.credits.title",
+          "value": "@l10n:widget.recent.sample.credits.value",
+          "detail": "@l10n:widget.recent.sample.credits.detail"
+        },
+        {
+          "title": "@l10n:widget.recent.sample.index.title",
+          "value": "@l10n:widget.recent.sample.index.value",
+          "detail": "@l10n:widget.recent.sample.index.detail"
+        }
+      ]
+    }
+  }
 }

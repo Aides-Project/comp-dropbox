@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Improved
+
+- Preview Recent changes in three sizes with fictional file metadata. The preview works offline and requires no Dropbox access.
+
+### Upgrade
+
+- Requires Aides 0.8.6 or later on the host and client. Existing permissions and folder bindings stay the same.
+
 ## 1.0.0
 
 ### Added
